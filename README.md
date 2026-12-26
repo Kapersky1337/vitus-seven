@@ -8,6 +8,10 @@ In one 7.2 by 6 km window of Vitus Lake at Alaska’s Bering Glacier, seven isla
 
 The area had already come up in an earlier exploratory survey for glacier-associated islands. This test remeasures a rectangle without seeding individual locations or hand-drawing boundaries. Region, thresholds and clear inspection dates were selected with knowledge of the images. The extra dates are sensitivity checks. This is an exploratory case study, with no estimate of completeness, no assertion of first discovery and no field confirmation of the nature of the substrate.
 
+## How high is the surface?
+
+[The ICESat-2 profile at B](https://kapersky1337.github.io/vitus-seven/#laser) adds a vertical measurement on 13 August 2026. Five estimates of the interior median, using different optical outlines of the same feature and one laser pass, range from 1.91 to 1.97 m above nearby water. The whole-mask result is much more sensitive. A grazing track at C is inconclusive. These data cannot identify the substrate. [See the photon data, sources and analysis](laser/README.md).
+
 ## How to check
 
 Use Python 3.14 with the packages listed in [requirements.txt](requirements.txt). Starting from the project root, run the following.
