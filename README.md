@@ -8,6 +8,16 @@ In one 7.2 by 6 km window of Vitus Lake at Alaska’s Bering Glacier, seven isla
 
 The area had already come up in an earlier exploratory survey for glacier-associated islands. This test remeasures a rectangle without seeding individual locations or hand-drawing boundaries. Region, thresholds and clear inspection dates were selected with knowledge of the images. The extra dates are sensitivity checks. This is an exploratory case study, with no estimate of completeness, no assertion of first discovery and no field confirmation of the nature of the substrate.
 
+## A bed above the measured surface?
+
+A local check against two NASA laser passes raises a problem with using a published bed model to infer land at this retreating margin. Eight of 36 model cells passing an exploratory water and laser screen put the bed over 50 m higher than the measured surface. In the example south of B, the estimates are 83.03 m for the bed and 13.37 m for the surface. This is a comparison between a modeled bed and later measurements, with unresolved timing, boundary and registration questions. It does not quantify erosion or regional model error. [Full check](crossing/README.md) · [Radar lines and model](radar/README.md) · [Reporting notes](REPORTING.md)
+
+## Which shapes merit a closer look?
+
+[Compare map editions](prior/README.md) · [294-scene separation test](separation/README.md) · [Control for apparent movement](motion/README.md) · [Infrared signal at C](substrate/README.md) · [Before atmospheric correction](atmos/README.md)
+
+[Google Earth KML](vitus.kml) · [GeoJSON](vitus.geojson) · [All coordinates](separation/points.csv). These are optical grid outlines. For comparison in a GIS, not navigation. With the root requirements and shapely 2.2.0, run `python3 exchange.py` at the repository root. It cross-checks the tables and rebuilds the polygons from the archived masks.
+
 ## How high is the surface?
 
 [The ICESat-2 profile at B](https://kapersky1337.github.io/vitus-seven/#laser) adds a vertical measurement on 13 August 2026. Five estimates of the interior median, using different optical outlines of the same feature and one laser pass, range from 1.91 to 1.97 m above nearby water. The whole-mask result is much more sensitive. A grazing track at C is inconclusive. These data cannot identify the substrate. [See the photon data, sources and analysis](laser/README.md).

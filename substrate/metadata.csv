@@ -1,0 +1,11 @@
+scene,source,baseline,offset_applied
+S2A_7VCG_20240820_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_7VCG_20240820_0_L2A,05.11,True
+S2B_7VCG_20250708_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20250708_0_L2A,05.11,True
+S2B_7VCG_20250728_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20250728_0_L2A,05.11,True
+S2B_7VCG_20260726_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20260726_0_L2A,05.12,True
+S2B_7VCG_20260901_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20260901_0_L2A,05.12,True
+S2B_7VCG_20260911_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20260911_0_L2A,05.12,True
+S2B_7VCG_20260924_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_7VCG_20260924_0_L2A,05.13,True
+S2C_7VCG_20260827_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_7VCG_20260827_0_L2A,05.12,True
+S2C_7VCG_20260909_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_7VCG_20260909_0_L2A,05.12,True
+S2C_7VCG_20260929_0_L2A,https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_7VCG_20260929_0_L2A,05.13,True
