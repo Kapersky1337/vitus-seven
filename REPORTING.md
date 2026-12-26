@@ -10,6 +10,10 @@ South of one shape, a 100 m model cell puts the bed at 83.03 m. NASA laser retur
 
 **What the numbers cover.** Two dates, 16 July 2025 and 13 August 2026. Eight beam tracks. In an exploratory screen of this small rectangle, 36 different model cells met the comparison rules. Eight put the modeled bed more than 50 m above the laser surface. These are adjacent, deliberately selected measurements. Extrapolating that fraction to Alaska would be unjustified. [Comparison and source data](crossing/README.md) · [Original study](https://doi.org/10.1029/2025JF008742) · [Bed archive](https://doi.org/10.25422/azu.data.22223923)
 
+### A historical caution
+
+USGS described unnamed islands here in 1993. Its survey figure ends south of all six footprints. The [map coverage check](prior/README.md#do-older-reports-of-unnamed-islands-cover-these-sites) explains why that report cannot identify or rule out these particular sites.
+
 ### What would settle the island question?
 
 - **D** survives 27 of 42 usable dates under the stricter separation test. Its surface pattern recurs in approximately the same position from 2024 to 2026. A dated aerial showing the northern edge or a local account of that shoal would help.

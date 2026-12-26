@@ -26,6 +26,12 @@ Each row uses the full 1 September 2026 Sentinel-2 footprint. The last two colum
 
 **The most important counterexample is Tsitus.** Its center also intersects the 2001 GLIMS ice outline. The [USGS glacier history](https://pubs.usgs.gov/pp/p1386k/pdf/06_1386K_chugach.pdf) documents ice advancing over part of this known island. [Earlier lake research](https://pubs.usgs.gov/of/1993/0266/report.pdf) records small unnamed islands. Neither source identifies the six coordinates as discoveries. A dated local observation, flight image or additional map could resolve an earlier appearance.
 
+## Do older reports of unnamed islands cover these sites?
+
+[USGS Open-File Report 93-266](https://dggs.alaska.gov/webpubs/usgs/of/text/of93-0266.pdf#page=4) describes small unnamed islands in Vitus Lake. That makes a lake-wide claim about finding unnamed islands untenable. Its [Figure 2 on page 14](https://dggs.alaska.gov/webpubs/usgs/of/text/of93-0266.pdf#page=14) combines a map drawn from 1990 air photos with 1991 survey tracks. The northern border is marked 60°11′ N (60.18333°). Even the southernmost point in the six optical outlines is at 60.18724° N. All six sit **beyond the top of that map**. Figure 2 cannot identify or exclude any of them. Its A–D letters refer to sediment basins. [Latitude limits](extent.csv)
+
+An additional [OpenStreetMap area query](https://api.openstreetmap.org/api/0.6/map.json?bbox=-143.385,60.16,-143.26,60.215) included nearby objects outside the lake relation. Tsitus was the only object in the [returned records](map-objects.csv) tagged as an island or islet. The API selects ways by their nodes. It can miss enclosing polygons and does not test historic deletions or other mapping services. Run `python3 prior/extent.py` to repeat the latitude and live area checks. Results may change. The extract in map-objects.csv is © OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
 ## Looking back through Landsat
 
 In seven older images, **0 of 42 site-date comparisons** recovered a closed patch matching at least half the union of its area with today's footprint. On three recent dates, **18 of 18** did. These counts held across three near-infrared thresholds. The known Tsitus control also changed from 0/7 to 3/3. This comparison detects a change in the image pattern. Ice, cloud, shadows, water level and differences between sensors can connect or break a patch. The dates and sites are correlated.
