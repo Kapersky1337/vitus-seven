@@ -1,5 +1,7 @@
 # Seven in the melt
 
+**New study** · [The lake below the bed](https://kapersky1337.github.io/vitus-seven/bed.html) · [Methods and limitations](STUDY.md) · [Download the research note](bed-study.pdf)
+
 **Zeel Patel · 26 December 2026 · Exploratory satellite measurements**
 
 [Open the interactive sequence](https://kapersky1337.github.io/vitus-seven/) · [Candidate ledger](all-candidates.csv) · [Every match](checks.csv) · [Parameter sweep](sensitivity.csv)

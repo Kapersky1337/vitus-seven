@@ -1,0 +1,67 @@
+"""Offline replay in a temporary copy. Does not rewrite the source tree."""
+import csv
+import os
+from pathlib import Path
+from statistics import median
+import shutil
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+
+ROOT=Path(__file__).resolve().parent
+if not __debug__: raise RuntimeError('Assertions must be enabled')
+def read(path):
+    with path.open(encoding='utf8') as f:return list(csv.DictReader(f))
+
+def replay(folder):
+    def table(path):return read(folder/(path+'.csv'))
+    def run(path):
+        f=folder/(path+'.py')
+        print('Rebuilding',path,flush=True)
+        proc=subprocess.run([sys.executable,f.name],cwd=f.parent,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+        if proc.returncode:raise RuntimeError(proc.stdout[-2500:])
+    for task in ('crossing/compare','crossing/cells','cause/registration','cause/profiles','cause/datum',
+                 'cause/counterfactual','triangulate/check','repeat/compare','worldtest/replay','worldtest/compare',
+                 'worldtest/sonar/depth','worldtest/sonar/center','viedma/profile','viedma/outline',
+                 'polar/audit','polar/contrast','polar/surface','blind/check'):
+        run(task)
+    original=table('triangulate/results')
+    alt={f"R{v['row']}C{v['col']}":float(v['gap_m']) for v in table('blind/alaska') if int(v['selected'])}
+    assert len(alt)==len(original)==36
+    assert all(abs(float(v['original_m'])-alt[v['id']])<.0011 for v in original)
+    assert sum(x>50 for x in alt.values())==8 and abs(alt['R38C27']-85.215)<.001
+    assert len(table('repeat/matches'))==12
+    for grid,n,k in [('native',36,8),('node',33,7)]:
+        a=[r for r in table('cause/cells') if r['grid']==grid]
+        assert len({r['id'] for r in a})==n
+        assert len({r['id'] for r in a if float(r['gap_m'])>50})==k
+    assert float(next(r for r in table('cause/alignment') if r['rule']=='node')['p100_abs_m'])<.00003
+    trials=table('cause/sensitivity')
+    assert len(trials)==80 and max(abs(float(v['distant_drop_m'])) for v in trials)<.91
+    assert abs(median(float(v['peak_drop_m']) for v in trials)-85.047)<.001
+    assert max(float(v['peak_after_m']) for v in trials)<13.336
+    world=table('worldtest/summary')
+    def counts(key):return sum(int(v[key] or 0) for v in world)
+    assert len(world)==20 and (counts('eligible'),counts('gt50'),counts('interior3x3'),counts('interior3x3_gt50'))==(6292,9,3771,0)
+    vs=table('viedma/pairs')
+    for year in ['2022','2026']:
+        compare=table('blind/viedma_'+year)
+        for r in compare:
+            m=next(v for v in vs if v['id']==f"R{r['row']}C{r['col']}" and r['beam']==v['day']+'-'+v['beam'])
+            assert abs(float(m['gap_m'])-float(r['gap_m']))<.0001
+    assert not any(int(v['n'])>=100 and float(v['p10_p90_m'])<=.5 and float(v['gap_m'] or 0)>50 for v in vs)
+    depths=table('worldtest/sonar/depth')
+    assert len(depths)==488
+    s=next(v for v in depths if v['id'].endswith('05076') and v['row']=='518' and v['col']=='345')
+    assert int(s['n'])==13 and float(s['stress_m'])==319.44 and float(s['survey_minus_model_m'])==450.427
+    assert float(table('worldtest/sonar/neighbourhood')[-1]['stress_gap_m'])==305.48
+    p=next(v for v in table('polar/contrast') if v['i']=='3303' and v['j']=='3390')
+    assert [float(p[k]) for k in ('grid_change_m','change_2022_m','change_2024_m')]==[302.346,21,21.5]
+    print('PASS • Alaska, glacier-edge experiment, optical screen, Argentina and Greenland')
+
+if __name__=='__main__':
+    os.environ['PROJ_NETWORK']='OFF'
+    with TemporaryDirectory() as tmp:
+        runroot=Path(tmp)/'study'
+        shutil.copytree(ROOT,runroot,ignore=shutil.ignore_patterns('.git','__pycache__','.venv','venv','node_modules'))
+        replay(runroot)

@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: "Please cite the analysis and credit Copernicus Sentinel and USGS Landsat data."
-title: "Seven in the melt. Tracking persistent footprints at Bering Glacier"
+title: "The lake below the bed. Glacier margin comparisons from Alaska, Patagonia and Greenland"
 authors:
   - family-names: Patel
     given-names: Zeel
 type: dataset
 date-released: 2026-12-26
 repository-code: "https://github.com/Kapersky1337/vitus-seven"
+version: 1.0.0
+url: "https://kapersky1337.github.io/vitus-seven/bed.html"

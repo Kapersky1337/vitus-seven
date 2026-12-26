@@ -1,5 +1,7 @@
 # Vitus Lake, Alaska · Notes for reporting and review
 
+**New study** · [The lake below the bed](https://kapersky1337.github.io/vitus-seven/bed.html) · [Methods and limitations](STUDY.md) · [Download the research note](bed-study.pdf)
+
 **Zeel Patel · 26 December 2026** · [Interactive investigation](https://kapersky1337.github.io/vitus-seven/) · [Report a correction](https://github.com/Kapersky1337/vitus-seven/issues/new)
 
 ### A search for islands turned up a height puzzle

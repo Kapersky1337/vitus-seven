@@ -1,3 +1,4 @@
 tiles/
 __pycache__/
 .DS_Store
+!worldtest/tiles/

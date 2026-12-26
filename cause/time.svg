@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 638" role="img" aria-labelledby="title desc">
+<title id="title">Vitus Lake, Alaska, R38C27</title>
+<desc id="desc">Local stereo surface heights fall below the released bed of 98.55 metres. In August 2026 the water-like laser returns have a median height of 13.34 metres. The mismatch is 85.22 metres.</desc>
+<rect width="1100" height="638" rx="12" fill="#fcfbf7"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="54.00" y="44.00" font-size="15" fill="#00796f" font-weight="700" text-anchor="start">VITUS LAKE    /    ALASKA     •     CELL R38C27</text>
+<text x="1046.00" y="44.00" font-size="15" fill="#536a78" font-weight="600" text-anchor="end">ZEEL PATEL</text>
+<text x="54.00" y="94.00" font-size="36" fill="#123850" font-weight="700" text-anchor="start">The laser reads 85 metres below the mapped bed</text>
+<text x="54.00" y="130.00" font-size="18" fill="#536a78" font-weight="400" text-anchor="start">Height above the WGS84 ellipsoid, metres</text>
+<path d="M94.00,500.00 L1032.00,500.00" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="506.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">0</text>
+<path d="M94.00,444.80 L1032.00,444.80" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="450.80" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">20</text>
+<path d="M94.00,389.60 L1032.00,389.60" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="395.60" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">40</text>
+<path d="M94.00,334.40 L1032.00,334.40" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="340.40" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">60</text>
+<path d="M94.00,279.20 L1032.00,279.20" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="285.20" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">80</text>
+<path d="M94.00,224.00 L1032.00,224.00" stroke="#d9dfdf" stroke-width="1" stroke-dasharray="none"/>
+<text x="77.00" y="230.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="end">100</text>
+<text x="94.00" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2011</text>
+<text x="269.92" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2014</text>
+<text x="445.83" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2017</text>
+<text x="621.58" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2020</text>
+<text x="797.50" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2023</text>
+<text x="973.42" y="531.00" font-size="17" fill="#536a78" font-weight="400" text-anchor="middle">2026</text>
+<path d="M94.00,228.00 L1032.00,228.00" stroke="#b64824" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text x="1032.00" y="213.00" font-size="20" fill="#b64824" font-weight="600" text-anchor="end">Modelled bed   98.55 m</text>
+<circle cx="103.95" cy="232.22" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="106.84" cy="224.39" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="223.69" cy="212.96" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="228.34" cy="215.20" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="233.64" cy="211.88" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="236.53" cy="218.65" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="244.88" cy="237.09" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="248.25" cy="238.27" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="253.22" cy="239.68" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="257.56" cy="222.06" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="283.56" cy="243.21" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="286.93" cy="257.87" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="289.50" cy="247.52" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="292.55" cy="262.45" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="295.92" cy="258.37" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="299.29" cy="251.86" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="301.70" cy="256.43" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="322.40" cy="261.67" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="344.87" cy="276.35" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="358.19" cy="287.46" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="363.65" cy="266.95" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="407.63" cy="300.89" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="424.32" cy="331.36" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="430.90" cy="317.84" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="438.45" cy="331.30" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="445.35" cy="336.49" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="508.91" cy="379.01" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="561.56" cy="398.83" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="563.64" cy="392.51" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="610.83" cy="428.82" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="613.08" cy="438.33" r="5.7" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<text x="132.00" y="180.00" font-size="18" fill="#00796f" font-weight="600" text-anchor="start">March 2013   104.00 m</text>
+<path d="M223.69,186.00 L223.69,204.96" stroke="#00796f" stroke-width="1" stroke-dasharray="none"/>
+<text x="465.00" y="360.00" font-size="18" fill="#00796f" font-weight="600" text-anchor="start">December 2018   36.66 m</text>
+<path d="M561.56,369.00 L561.56,389.83" stroke="#00796f" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1001.37,228.00 L1017.37,228.00" stroke="#123850" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1001.37,463.19 L1017.37,463.19" stroke="#123850" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1009.37,228.00 L1009.37,463.19" stroke="#123850" stroke-width="2" stroke-dasharray="none"/>
+<text x="987.37" y="353.60" font-size="30" fill="#123850" font-weight="700" text-anchor="end">85.22 m</text>
+<text x="989.37" y="469.19" font-size="19" fill="#1664b4" font-weight="600" text-anchor="end">August 2026   13.34 m</text>
+<circle cx="1009.37" cy="463.19" r="8" fill="#1664b4" stroke="#fcfbf7" stroke-width="1.3"/>
+<circle cx="59.00" cy="570.00" r="6" fill="#00796f" stroke="#fcfbf7" stroke-width="1.3"/>
+<text x="75.00" y="576.00" font-size="17" fill="#00796f" font-weight="600" text-anchor="start">ArcticDEM, 22 m patch at pixel centre</text>
+<circle cx="460.00" cy="570.00" r="6" fill="#1664b4" stroke="#fcfbf7" stroke-width="1.3"/>
+<text x="476.00" y="576.00" font-size="17" fill="#1664b4" font-weight="600" text-anchor="start">ICESat-2, laser median in 100 m cell</text>
+<text x="54.00" y="609.00" font-size="16" fill="#536a78" font-weight="400" text-anchor="start">Sources   PGC ArcticDEM v4.1   /   Tober et al. (2026)   /   NASA ATL03     •     Strip heights lack common ground control.</text>
+</g></svg>

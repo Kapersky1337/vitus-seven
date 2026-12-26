@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 610" role="img" aria-labelledby="title desc">
+<title id="title">Viedma, Argentina. The mapped bed drops 172 m. The laser rises 0.02 m.</title>
+<desc id="desc">In column 353, from row 497 to 498, the bed falls from 414.28 to 241.87 metres. The May 2022 laser medians are 267.10 and 267.12 metres. The May 2026 beams pass farther west. This is an exploratory comparison. In row 497, 113 of 198 photons lie outside the historic glacier outline.</desc>
+<rect width="1120" height="610" rx="12" fill="#fcfbf7"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="48" y="42" fill="#00796f" font-size="16" font-weight="700" text-anchor="start">VIEDMA GLACIER   /   ARGENTINA</text>
+<text x="1072" y="42" fill="#506775" font-size="16" font-weight="600" text-anchor="end">ZEEL PATEL</text>
+<text x="48" y="89" fill="#123850" font-size="36" font-weight="700" text-anchor="start">The mapped bed drops 172 m. The laser rises 0.02 m.</text>
+<text x="48" y="131" fill="#123850" font-size="20" font-weight="700" text-anchor="start">20 May 2022   ·   gt1l   ·   Column 353</text>
+<text x="48" y="159" fill="#506775" font-size="17" font-weight="400" text-anchor="start">Height above the WGS84 ellipsoid (m)</text>
+<text x="724" y="131" fill="#123850" font-size="20" font-weight="700" text-anchor="start">Laser tracks on the 100 m grid</text>
+<path d="M724.00,154.00 L751.00,154.00" fill="none" stroke="#00796f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="759" y="159" fill="#00796f" font-size="16" font-weight="600" text-anchor="start">2022</text>
+<path d="M818.00,154.00 L846.00,154.00" fill="none" stroke="#123850" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="854" y="159" fill="#123850" font-size="16" font-weight="600" text-anchor="start">2026</text>
+<text x="1072" y="159" fill="#506775" font-size="16" font-weight="500" text-anchor="end">North ↑</text>
+<path d="M98.00,459.00 L646.00,459.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="83" y="465.0" fill="#506775" font-size="16" font-weight="400" text-anchor="end">100</text>
+<path d="M98.00,385.00 L372.00,385.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M509.00,385.00 L646.00,385.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="83" y="391.0" fill="#506775" font-size="16" font-weight="400" text-anchor="end">200</text>
+<path d="M98.00,311.00 L646.00,311.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="83" y="317.0" fill="#506775" font-size="16" font-weight="400" text-anchor="end">300</text>
+<path d="M98.00,237.00 L646.00,237.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="83" y="243.0" fill="#506775" font-size="16" font-weight="400" text-anchor="end">400</text>
+<path d="M98.00,201.00 L98.00,459.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="166.5" y="487" fill="#506775" font-size="16" font-weight="600" text-anchor="middle">R497</text>
+<path d="M235.00,201.00 L235.00,459.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="303.5" y="487" fill="#506775" font-size="16" font-weight="600" text-anchor="middle">R498</text>
+<path d="M372.00,201.00 L372.00,459.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="440.5" y="487" fill="#506775" font-size="16" font-weight="600" text-anchor="middle">R499</text>
+<path d="M509.00,201.00 L509.00,459.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="577.5" y="487" fill="#506775" font-size="16" font-weight="600" text-anchor="middle">R500</text>
+<path d="M98.00,226.43 L235.00,226.43 L235.00,354.02 L372.00,354.02 L372.00,365.55 L509.00,365.55 L509.00,442.89 L646.00,442.89" fill="none" stroke="#a9371b" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="166.5" y="214.430358" fill="#a9371b" font-size="17" font-weight="700" text-anchor="middle">414.28</text>
+<text x="303.5" y="375.017902" fill="#a9371b" font-size="17" font-weight="700" text-anchor="middle">241.87</text>
+<text x="440.5" y="386.55132" fill="#a9371b" font-size="17" font-weight="700" text-anchor="middle">226.28</text>
+<text x="577.5" y="430.88502" fill="#a9371b" font-size="17" font-weight="700" text-anchor="middle">121.78</text>
+<path d="M98.00,335.35 L235.00,335.35 L235.00,335.33 L372.00,335.33 L372.00,335.37 L509.00,335.37 L509.00,335.36 L646.00,335.36" fill="none" stroke="#00796f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="166.5" y="323.34836800000005" fill="#00796f" font-size="17" font-weight="700" text-anchor="middle">267.10</text>
+<text x="303.5" y="323.331792" fill="#00796f" font-size="17" font-weight="700" text-anchor="middle">267.12</text>
+<text x="642" y="323.364426" fill="#00796f" font-size="17" font-weight="700" text-anchor="end">ICESat-2 median</text>
+<text x="642" y="404.88502" fill="#a9371b" font-size="17" font-weight="700" text-anchor="end">IceBoost bed</text>
+<text x="48" y="520" fill="#506775" font-size="16" font-weight="400" text-anchor="start">At R497, the mapped bed sits 147.19 m above the laser median.</text>
+<path d="M679.00,115.00 L679.00,519.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="810.0" y="186" fill="#123850" font-size="16" font-weight="600" text-anchor="middle">C351</text>
+<text x="761" y="238.0" fill="#123850" font-size="16" font-weight="600" text-anchor="end">R497</text>
+<rect x="773" y="196" width="74" height="74" fill="#f6d9c9" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="773" y="270" width="74" height="74" fill="#f6d9c9" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="773" y="344" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="773" y="418" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<text x="884.0" y="186" fill="#123850" font-size="16" font-weight="600" text-anchor="middle">C352</text>
+<text x="761" y="312.0" fill="#123850" font-size="16" font-weight="600" text-anchor="end">R498</text>
+<rect x="847" y="196" width="74" height="74" fill="#f6d9c9" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="847" y="270" width="74" height="74" fill="#f6d9c9" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="847" y="344" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="847" y="418" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<text x="958.0" y="186" fill="#123850" font-size="16" font-weight="600" text-anchor="middle">C353</text>
+<text x="761" y="386.0" fill="#123850" font-size="16" font-weight="600" text-anchor="end">R499</text>
+<rect x="921" y="196" width="74" height="74" fill="#f6d9c9" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="921" y="270" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="921" y="344" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="921" y="418" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<text x="1032.0" y="186" fill="#123850" font-size="16" font-weight="600" text-anchor="middle">C354</text>
+<text x="761" y="460.0" fill="#123850" font-size="16" font-weight="600" text-anchor="end">R500</text>
+<rect x="995" y="196" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="995" y="270" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="995" y="344" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<rect x="995" y="418" width="74" height="74" fill="#fcfbf7" stroke="#9fb0b6" stroke-width="1"/>
+<path d="M840.77,196.11 L841.06,200.30 L841.36,204.48 L841.73,209.71 L842.26,217.03 L842.61,221.73 L842.92,225.90 L843.22,230.07 L843.42,232.68 L843.85,238.42 L844.28,244.15 L844.59,248.32 L844.99,253.53 L845.35,258.21 L845.91,265.50 L846.27,270.18 L846.59,274.35 L846.83,277.47 L847.07,280.59 L847.43,285.27 L848.18,295.18 L848.42,298.30 L848.73,302.47 L849.12,307.68 L849.43,311.85 L849.98,319.15 L850.63,328.01 L851.03,333.23 L851.29,336.88 L851.60,341.06 L851.86,344.71 L852.47,353.07 L852.95,359.86 L853.21,363.52 L853.55,368.22 L853.73,370.84 L854.13,376.59 L854.42,380.77 L854.81,386.53 L855.17,391.76 L855.49,396.47 L855.70,399.61 L856.02,404.33 L856.50,411.66 L856.85,416.90 L857.12,421.09 L857.53,427.38 L857.77,431.05 L858.37,440.48 L858.57,443.62 L858.81,447.29 L858.99,450.43 L859.23,454.10 L859.50,458.29 L859.73,461.96 L859.99,466.15 L860.22,469.81 L860.45,473.48 L860.61,476.09 L860.75,478.19 L861.00,482.37 L861.23,486.03 L861.43,489.17 L861.56,491.26" fill="none" stroke="#123850" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M906.85,197.38 L907.74,209.79 L908.89,225.82 L909.27,230.99 L910.26,244.98 L910.97,254.32 L911.79,265.34 L913.37,286.34 L915.02,307.94 L916.60,328.52 L917.66,342.23 L919.44,365.32 L921.36,390.32 L922.89,410.55 L924.09,426.59 L925.36,443.65 L926.19,455.02 L927.28,470.08 L927.81,477.36 L928.81,491.42 L928.81,491.42" fill="none" stroke="#123850" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M957.10,196.75 L956.39,202.98 L955.78,208.16 L955.37,211.79 L954.83,216.45 L954.52,219.04 L953.79,225.25 L953.25,229.90 L952.63,235.09 L952.08,239.76 L951.72,242.87 L951.42,245.46 L950.99,249.09 L950.62,252.20 L950.37,254.28 L949.88,258.43 L949.50,261.54 L949.14,264.65 L948.81,267.24 L948.63,268.80 L948.38,270.87 L948.12,272.95 L947.87,275.02 L947.68,276.57 L947.24,280.20 L946.93,282.80 L946.55,285.91 L946.42,286.95 L946.10,289.54 L945.84,291.61 L945.72,292.65 L945.52,294.20 L945.33,295.76 L945.07,297.83 L944.94,298.87 L944.82,299.91 L944.49,302.50 L944.24,304.57 L944.12,305.61 L943.92,307.16 L943.65,309.24 L943.52,310.27 L943.40,311.31 L943.13,313.38 L942.93,314.94 L942.88,315.46 L942.68,317.01 L942.48,318.57 L942.28,320.12 L942.15,321.16 L941.96,322.72 L941.76,324.27 L941.71,324.79 L941.50,326.34 L941.38,327.38 L941.18,328.94 L940.99,330.49 L940.78,332.05 L940.60,333.61 L940.40,335.17 L940.27,336.20 L940.07,337.76 L939.93,338.79 L939.80,339.83 L939.60,341.38 L939.53,341.90 L939.40,342.93 L939.26,343.97 L939.06,345.52 L938.79,347.59 L938.66,348.63 L938.47,350.18 L938.19,352.25 L938.06,353.29 L937.86,354.84 L937.67,356.40 L937.32,358.99 L937.12,360.54 L936.72,363.65 L936.45,365.72 L936.12,368.31 L935.79,370.90 L935.67,371.94 L935.32,374.53 L934.92,377.64 L934.67,379.72 L934.39,381.79 L934.07,384.38 L933.81,386.46 L933.54,388.53 L933.28,390.61 L932.95,393.20 L932.76,394.76 L932.56,396.32 L932.37,397.88 L932.11,399.95 L931.93,401.51 L931.60,404.11 L931.40,405.67 L931.14,407.75 L930.83,410.35 L930.63,411.91 L930.45,413.47 L930.27,415.03 L930.00,417.11 L929.75,419.19 L929.49,421.27 L929.31,422.83 L929.07,424.91 L928.88,426.48 L928.77,427.52 L928.56,429.08 L928.44,430.12 L928.25,431.68 L928.07,433.24 L927.95,434.29 L927.89,434.81 L927.70,436.37 L927.56,437.39 L927.33,439.48 L927.14,441.05 L926.97,442.62 L926.73,444.71 L926.49,446.80 L926.37,447.84 L926.26,448.89 L926.14,449.93 L926.03,450.98 L925.86,452.55 L925.75,453.60 L925.51,455.69 L925.33,457.25 L925.16,458.82 L924.98,460.39 L924.87,461.44 L924.64,463.53 L924.41,465.62 L924.23,467.19 L924.12,468.23 L923.95,469.80 L923.84,470.85 L923.72,471.90 L923.55,473.46 L923.45,474.51 L923.20,476.60 L923.10,477.65 L922.93,479.22 L922.87,479.74 L922.75,480.79 L922.65,481.83 L922.47,483.40 L922.30,484.97 L922.07,487.06 L921.91,488.63 L921.79,489.67 L921.56,491.76 L921.57,491.77" fill="none" stroke="#00796f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="724" y="506" width="16" height="16" fill="#f6d9c9" stroke="#a9371b" stroke-width="1"/>
+<text x="751" y="520" fill="#123850" font-size="16" font-weight="400" text-anchor="start">Bed &gt;50 m above a laser median</text>
+<path d="M48.00,539.00 L1072.00,539.00" fill="none" stroke="#cfd9d9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="48" y="565" fill="#123850" font-size="17" font-weight="600" text-anchor="start">This exploratory test flags gaps over 50 m without Alaska’s photon count or spread filters.</text>
+<text x="48" y="590" fill="#506775" font-size="17" font-weight="400" text-anchor="start">In R497C353, 113 of the 198 photons from 2022 fell outside the historic glacier outline.</text>
+</g></svg>

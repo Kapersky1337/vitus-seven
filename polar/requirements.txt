@@ -1,0 +1,5 @@
+numpy==2.5.5
+pyproj==3.8.0
+requests==2.34.2
+tifffile==2026.12.12
+rasterio==1.5.2
