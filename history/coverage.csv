@@ -1,0 +1,5 @@
+area,catalog,hits,ids,url
+center,"arcticdem-strips-s2s041-2m,arcticdem-strips-s2s042-2m",0,,https://stac.pgc.umn.edu/api/v1/search?collections=arcticdem-strips-s2s041-2m%2Carcticdem-strips-s2s042-2m&bbox=-143.35568%2C60.19481%2C-143.35567%2C60.19483&datetime=2020-01-01T00%3A00%3A00Z%2F2026-12-26T00%3A00%3A00Z&limit=100
+center,earthdem-strips-s2s041-2m,0,,https://stac.pgc.umn.edu/api/v1/search?collections=earthdem-strips-s2s041-2m&bbox=-143.35568%2C60.19481%2C-143.35567%2C60.19483&datetime=2020-01-01T00%3A00%3A00Z%2F2026-12-26T00%3A00%3A00Z&limit=100
+vicinity,"arcticdem-strips-s2s041-2m,arcticdem-strips-s2s042-2m",0,,https://stac.pgc.umn.edu/api/v1/search?collections=arcticdem-strips-s2s041-2m%2Carcticdem-strips-s2s042-2m&bbox=-143.359%2C60.192%2C-143.352%2C60.198&datetime=2020-01-01T00%3A00%3A00Z%2F2026-12-26T00%3A00%3A00Z&limit=100
+vicinity,earthdem-strips-s2s041-2m,0,,https://stac.pgc.umn.edu/api/v1/search?collections=earthdem-strips-s2s041-2m&bbox=-143.359%2C60.192%2C-143.352%2C60.198&datetime=2020-01-01T00%3A00%3A00Z%2F2026-12-26T00%3A00%3A00Z&limit=100

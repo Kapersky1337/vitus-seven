@@ -12,6 +12,10 @@ The area had already come up in an earlier exploratory survey for glacier-associ
 
 [The ICESat-2 profile at B](https://kapersky1337.github.io/vitus-seven/#laser) adds a vertical measurement on 13 August 2026. Five estimates of the interior median, using different optical outlines of the same feature and one laser pass, range from 1.91 to 1.97 m above nearby water. The whole-mask result is much more sensitive. A grazing track at C is inconclusive. These data cannot identify the substrate. [See the photon data, sources and analysis](laser/README.md).
 
+## A slope before the lake
+
+[Compare the cross sections](https://kapersky1337.github.io/vitus-seven/#history). At four fixed positions from the 2026 track, the north end stood 20.90 to 24.28 m above the south end on seven usable stereo strips from 2016–19. The two laser endpoints now read just 0.11 m apart in elevation. There is a rise between them. [Source heights, quality flags and limitations](history/README.md). DEM(s) courtesy of the Polar Geospatial Center.
+
 ## How to check
 
 Use Python 3.14 with the packages listed in [requirements.txt](requirements.txt). Starting from the project root, run the following.
