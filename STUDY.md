@@ -1,8 +1,8 @@
 # The lake below the bed
 
-**Zeel Patel · Research note and reproducible data · 26 December 2026 · v1.0.0**
+**Zeel Patel · Research note and reproducible data · 26 December 2026 · v1.1.0**
 
-[Interactive report](https://kapersky1337.github.io/vitus-seven/bed.html) · [Five-page note](bed-study.pdf) · [Replay status](https://github.com/Kapersky1337/vitus-seven/actions/workflows/replay.yml) · [Report a correction](https://github.com/Kapersky1337/vitus-seven/issues)
+[Interactive report](https://kapersky1337.github.io/vitus-seven/bed.html) · [Six-page note](bed-study.pdf) · [Replay status](https://github.com/Kapersky1337/vitus-seven/actions/workflows/replay.yml) · [Report a correction](https://github.com/Kapersky1337/vitus-seven/issues)
 
 ## Alaska
 
@@ -11,6 +11,7 @@ A glacier bed inferred from radar and a boundary condition sits above a flat, wa
 - [Laser and optical screen](crossing/). The 13 August 2026 return at R38C27 is 13.336 m. The supplied grid gives a mean bed of 98.551 m. The nearest archived 50 m radar bed pick is almost a kilometre from the inferred node. Requiring a positive gap of this magnitude over a whole 5 × 5 square would reject the example. [Repeat segment search](repeat/) includes two cells with multiple dates.
 - [Source reconstruction](cause/). Bed plus supplied thickness matches the archived elevation grid to within 0.000023 m at a reconstructed offset across 3,661 valid cells. Reassigning the observations to those nodes retains seven gaps above 50 m and the same maximum. One local EGM2008 conversion is about 12 m. Neither adjustment accounts for the peak.
 - [Controlled model experiment](cause/counterfactual.py). In 80 local fits, changing only nearby water-affected boundary values lowers the six-cell average by 73–91 m. Matching changes to three distant points shift it by less than a metre. The single-cell median reduction at R38C27 is 85.05 m. The modern water level enters this intervention. The fit is a test of sensitivity, not independent validation.
+- [Removal without a lake level](cause/DELETION.md). Across every combination of the five reconstructed boundary points within 1 km, removing one or two never puts R38C27 below the laser. Removing all five does in 80 of 80 fits. The resulting heights vary widely.
 - [Substituting thickness](triangulate/). Alternative inputs on common coverage remove the four >50 m discrepancies retained in that subset. The other four flagged Alaska locations lack complete alternative coverage. These differences do not identify the correct depth.
 
 **What could disprove this explanation?** Recreate the original 100 m fit with and without the suspected margin constraints. A small change in that run would weaken the explanation. Survey the actual footprint at 60.190239° N, 143.353909° W. A transition in surface type, a mismatched footprint or a displaced reference grid could change the physical interpretation. [Report a check](https://github.com/Kapersky1337/vitus-seven/issues) with location, date, coverage and vertical reference. There is no claim of island discovery or corrected bathymetry.
@@ -37,7 +38,7 @@ python replay_study.py
 
 ## Credit and status
 
-Cite as **Patel, Zeel (2026). The lake below the bed. Glacier margin comparisons from Alaska, Patagonia and Greenland. Version 1.0.0.** [Public release](https://github.com/Kapersky1337/vitus-seven/releases/tag/v1.0.0).
+Cite as **Patel, Zeel (2026). The lake below the bed. Glacier margin comparisons from Alaska, Patagonia and Greenland. Version 1.1.0.** [Public release](https://github.com/Kapersky1337/vitus-seven/releases/tag/v1.1.0).
 
 Project direction and publication by Zeel Patel. AI tools performed the implementation, data processing, modeling, internal replication and drafting. The original survey teams collected the observations. This exploratory release has not undergone independent human verification or peer review. No institutional endorsement is implied.
 

@@ -8,6 +8,8 @@ At the strongest [laser crossing](../crossing/), a published model puts the glac
 
 ![Stereo observations at the largest discrepancy, with the later laser return and modelled bed](time.svg)
 
+[Follow-up test](DELETION.md) · What happens when the points are removed entirely, without substituting a lake height?
+
 ## Follow one cell
 
 R38C27 lies at 60.190239° N, 143.353909° W on the published grid. Its bed estimate of 98.551 m plus 5.420 m of modelled ice implies a surface of 103.970 m using the unrounded rasters. In March 2013, stereo imagery independently put the surface near 104 m. By late 2019 it was close to 22 m. In August 2026, 522 high-confidence photons on a single beam had a median height of 13.336 m.

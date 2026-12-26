@@ -21,7 +21,7 @@ def replay(folder):
         proc=subprocess.run([sys.executable,f.name],cwd=f.parent,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
         if proc.returncode:raise RuntimeError(proc.stdout[-2500:])
     for task in ('crossing/compare','crossing/cells','cause/registration','cause/profiles','cause/datum',
-                 'cause/counterfactual','triangulate/check','repeat/compare','worldtest/replay','worldtest/compare',
+                 'cause/counterfactual','cause/omit','triangulate/check','repeat/compare','worldtest/replay','worldtest/compare',
                  'worldtest/sonar/depth','worldtest/sonar/center','viedma/profile','viedma/outline',
                  'polar/audit','polar/contrast','polar/surface','blind/check'):
         run(task)
@@ -40,6 +40,12 @@ def replay(folder):
     assert len(trials)==80 and max(abs(float(v['distant_drop_m'])) for v in trials)<.91
     assert abs(median(float(v['peak_drop_m']) for v in trials)-85.047)<.001
     assert max(float(v['peak_after_m']) for v in trials)<13.336
+    subsets=table('cause/subsets')
+    assert len(subsets)==2560
+    assert [sum(int(v['removed'])==n and float(v['after_m'])<13.336 for v in subsets) for n in range(6)]==[0,0,0,5,61,80]
+    sweep=table('cause/deletion')
+    assert len(sweep)==240 and max(float(v['omit5_peak_m']) for v in sweep)<5.37
+    assert max(abs(float(v['all_peak_m'])-float(v['next5_peak_m'])) for v in sweep)<4.21
     world=table('worldtest/summary')
     def counts(key):return sum(int(v[key] or 0) for v in world)
     assert len(world)==20 and (counts('eligible'),counts('gt50'),counts('interior3x3'),counts('interior3x3_gt50'))==(6292,9,3771,0)
