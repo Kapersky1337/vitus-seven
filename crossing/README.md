@@ -40,3 +40,25 @@ python3 crossing/figure.py
 The short passes are in [crossings.csv](crossings.csv). To refresh the longer photon windows, run [beams.py](beams.py) in a clean directory without the eight dated NPZ files. For a separate check, use [the original passes](../laser/README.md) and [the unresampled two-band grid](../radar/bed-window.tif). Each NPZ contains numeric values and a source URL. Blank neighbourhood fields mean that at least one model neighbour was missing.
 
 Credit for the bed grid and model values belongs to Tober, Christoffersen, Holt, Truffer and Larsen (2026), University of Arizona Research Data Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The grid is cropped. Tables and figure are derived comparisons. Laser data courtesy of NASA ICESat-2 via OpenAltimetry. Contains modified Copernicus Sentinel data (2025–2026).
+
+### Geographic cross-check
+
+Run `python3 crossing/cells.py` to regenerate the [36 cell polygons](cells.geojson) and the [map overlay](overlay.json). An ID such as R36C26 is the zero-based row and column of the cropped GeoTIFF. The map uses the exact transformed corners of each screened model cell. The background is a 1 September 2026 Sentinel-2 image for orientation. At cells crossed by multiple beams, every qualifying beam agrees about whether the difference exceeds 50 m. These are model comparisons on water-like areas. The [optical outlines](../vitus.geojson) are a separate geographic layer.
+
+### What if the grid is off?
+
+Run `python3 crossing/stress.py` for the [36 variants](stress.csv). The baseline uses the native cell and the reported model mean. I varied the minimum photon count from 50 to 500 and the maximum 10th-to-90th percentile range from 0.4 to 0.75 m, using the exported table rounded to millimetres. Where multiple beams pass, every passing measurement must clear the difference threshold. Between six and eight cells exceed 50 m under these native-cell choices.
+
+A much harsher test allows the comparison to move to **any** adjacent cell. For each neighbouring model value, first subtract its reported two-sigma. Use the lowest result in the entire square, rejecting incomplete neighbourhoods. This is an adversarial check, not a confidence interval or a recommended registration shift.
+
+| Baseline photon rules | Complete cells | Bed above laser | More than 50 m above |
+|---|---:|---:|---:|
+| Native mean | 36 | 12 | 8 |
+| Minimum lower value in 3 × 3 | 33 | 5 | 3 |
+| Minimum lower value in 5 × 5 | 31 | 2 | 0 |
+
+All twelve combinations of photon count and spread leave three gaps over 50 m at 3 × 3 and none at 5 × 5. The result depends on where and how the bed is sampled. It does not establish an 80 m error at a known physical point.
+
+### Is there a separate water-level measurement?
+
+The [geoid check](geoid.py) uses small ranges from the NGA grid distributed by PROJ. At B it gives a separation of about 12.08 m between the height references. This is only a datum check. A [Hydrocron](https://podaac.github.io/hydrocron/overview/) search for SWOT lake 8111034102 returned 282 records for the selected period, no usable result for 13 August 2026 and no rows passing both the quality and complete-coverage filter. The [USGS gauge series search](https://api.waterdata.usgs.gov/ogcapi/v0/collections/time-series-metadata/items?bbox=-143.730,60.050,-143.240,60.230&f=json&limit=100) also returned no series in the window. Neither result provides independent validation of a lake height.
