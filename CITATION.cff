@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the analysis and credit Copernicus Sentinel and USGS Landsat data."
+title: "Seven in the melt. Tracking persistent footprints at Bering Glacier"
+authors:
+  - family-names: Patel
+    given-names: Zeel
+type: dataset
+date-released: 2026-12-26
+repository-code: "https://github.com/Kapersky1337/vitus-seven"
