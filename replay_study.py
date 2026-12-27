@@ -24,7 +24,7 @@ def replay(folder):
                  'cause/counterfactual','cause/omit','triangulate/check','repeat/compare','worldtest/replay','worldtest/compare',
                  'worldtest/sonar/depth','worldtest/sonar/center','viedma/profile','viedma/outline',
                  'polar/audit','polar/contrast','polar/surface','blind/check',
-                 'othermodel/compare','othermodel/stress','distance/depth500','helicopter/flight',
+                 'othermodel/compare','othermodel/stress','othermodel/geometry','distance/depth500','helicopter/flight',
                  'helicopter/relief','atlas/prepare'):
         run(task)
     original=table('triangulate/results')
@@ -79,6 +79,13 @@ def replay(folder):
     assert len(pairs)==27 and pairs<=set(cells)
     assert max(float(cells[k]['far']) for k in pairs)<210
     assert max(float(cells[k]['ice']) for k in pairs)<409
+    geometry=table('othermodel/geometry')
+    assert len(geometry)==475 and sum(float(v['gap2'])>0 for v in geometry)==302
+    deep=[v for v in geometry if float(v['sonar'])>=500]
+    assert len(deep)==121 and all(float(v['gap2'])>86 for v in deep)
+    assert sum(float(v['gap3'])>0 for v in deep)==115
+    assert {v['site'] for v in deep if float(v['gap3'])<=0}=={'Upsala'}
+    assert sum(float(v['stress'])>25 for v in deep)==86
     checks=[v for v in table('othermodel/stress') if v['interior3x3']=='1' and v['both_miss_3']!='']
     assert len(checks)==324 and sum(int(v['both_miss_3']) for v in checks)==70
     assert sum(float(v['survey_lower_m'])>500 and max(float(v['iceboost_3_m']),float(v['farinotti_3_m']))+25<500 for v in checks)==57

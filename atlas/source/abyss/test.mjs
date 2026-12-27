@@ -21,7 +21,15 @@ try{
    console.log('axe',await p.evaluate(async()=> (await window.axe.run()).violations.map(v=>v.id+' '+v.nodes.slice(0,3).map(n=>n.target[0]))))
   }
  }
- for(const sec of ['test','map','readings'])await p.locator('#'+sec).screenshot({path:'abyss/'+name+sec+'.jpg'})
+ for(const sec of ['test','map','readings','geometry'])await p.locator('#'+sec).screenshot({path:'abyss/'+name+sec+'.jpg'})
+ const bounds=()=>p.locator('#bounds p.font-mono').allInnerTexts()
+ assert.deepEqual(await bounds(),['302/475','121/121','218/472','115/121'])
+ await p.locator('#extra').fill('100')
+ assert.deepEqual(await bounds(),['189/475','116/121','125/472','100/121'])
+ await p.locator('#extra').fill('420')
+ assert.deepEqual(await bounds(),['0/475','0/121','0/472','0/121'])
+ await p.locator('#clear').click()
+ assert.deepEqual(await bounds(),['302/475','121/121','218/472','115/121'])
  const counters=()=>p.locator('#totals>div').allInnerTexts().then(v=>v.map(x=>+x.split('\n').pop()))
  assert.deepEqual(await counters(),[0,0,121])
  await p.locator('#cut').fill('400')

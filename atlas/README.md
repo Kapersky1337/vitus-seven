@@ -1,6 +1,6 @@
 # Half a kilometre down
 
-**Zeel Patel · 27 December 2026 · Version 2.0.0**
+**Zeel Patel · 27 December 2026 · Version 2.1.0**
 
 [Interactive story](https://kapersky1337.github.io/vitus-seven/deep.html) · [Versión en español](https://kapersky1337.github.io/vitus-seven/profundidad.html) · [Film](https://kapersky1337.github.io/vitus-seven/atlas/depth.mp4) · [Video en español](https://kapersky1337.github.io/vitus-seven/atlas/profundidad.mp4)
 
@@ -29,6 +29,10 @@ The interface starts at an exploratory round threshold picked after seeing the d
 Subtract the historical ice thickness from each model’s paired surface elevation. Convert IceBoost heights using its supplied geoid. Subtract the resulting elevation from 250 m at Viedma or 185 m at Upsala. Negative implied depth means the bed sits above the reference. The Farinotti archive describes metres above sea level without specifying a geoid. These lake levels are nominal. Treating a glacier reconstruction as an estimate of lake depth assumes grounded ice and a stable bed. The test cannot isolate the roles of floating ice, sparse measurements, terrain smoothing, glacier change or surface and reference errors.
 
 The opening illustration shows the square with the highest survey median. At [R518C345](https://kapersky1337.github.io/vitus-seven/deep.html?cell=Viedma-R518C345#map) the two derived values are 18.33 m and 398.01 m. [Thirteen soundings](../worldtest/sonar/observations.csv) have a median of 848.44 m. Five share the same depth and nearby returns are correlated. This square already appeared in [version 1.1](../STUDY.md). It cannot represent the typical discrepancy. The drawn boat and mountains illustrate scale. The pulse uses an illustrative time scale. The maps are georeferenced Sentinel-2 true-colour images of the area after the surveys.
+
+## Can the surface height explain it?
+
+[Use the slider](https://kapersky1337.github.io/vitus-seven/deep.html#geometry) or [check the geometric calculation](../othermodel/GEOMETRY.md). If historical ice extended from a persistent bed to at least the lake level at survey time, the ice had to be at least as thick as the water above that bed. This is a conditional comparison of thickness and measured water depth. It needs no numerical lake height. The third thickness source is the four-pixel mean from [Millan et al.](https://doi.org/10.1038/s41561-021-00885-z) for each fully covered 100 m square. See [sampling details and source terms](../othermodel/#attribution-and-rights).
 
 ## Ways to challenge the result
 

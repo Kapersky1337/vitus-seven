@@ -215,3 +215,24 @@ el('locate').onclick=()=>{lake.value='Upsala';options(readings[Number(step.value
 step.oninput=plotRun
 new ResizeObserver(plotRun).observe(track)
 plotRun()
+
+declare const GAPS:[number,number,number|string][]
+const extra=el<HTMLInputElement>('extra')
+if(GAPS.length!==475)throw Error('Thickness table incomplete')
+function bound(){
+ const allowance=Number(extra.value)
+ el('bonus').textContent='+'+meter(allowance)
+ const header='<div class="grid grid-cols-[1.2fr_1fr_1fr] text-center gap-1 items-center text-xs sm:text-sm mt-3"><span></span><span>'+t('All cells','Todas')+'</span><span>≥500 m</span></div>'
+ const compare=(col:1|2,label:string)=>{
+  const pair=[0,500].map(cut=>{
+   const population=GAPS.filter(r=>r[0]>=cut&&typeof r[col]==='number')
+   const count=population.filter(r=>Number(r[col])>allowance).length
+   return '<div><p class="font-mono tabular-nums"><span class="text-[#8af3df]">'+count+'</span>/'+population.length+'</p><div class="mt-2 bg-white/10 h-1"><div class="bg-[#8af3df] h-1" style="width:'+100*count/population.length+'%"></div></div></div>'
+  }).join('')
+  return '<div class="grid grid-cols-[1.2fr_1fr_1fr] text-center items-center text-xs sm:text-lg mt-4 gap-1"><p class="text-left sm:text-base">'+label+'</p>'+pair+'</div>'
+ }
+ el('bounds').innerHTML=header+compare(1,t('First pair','Dos modelos'))+compare(2,t('All three','Los tres'))
+}
+extra.oninput=bound
+el('clear').onclick=()=>{extra.value='0';bound()}
+bound()

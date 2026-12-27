@@ -8,7 +8,7 @@ function csv(n){
  return lines.map(l=>Object.fromEntries(l.split(',').map((v,i)=>[keys[i],(!v||isNaN(Number(v)))?v:Number(v)])))
 }
 const data=csv('atlas/comparison')
-const esbuild=(f,es)=>buildSync({entryPoints:['abyss/'+f+'.ts'],bundle:true,write:false,minify:true,define:{RUN:JSON.stringify(csv('distance/sequences').filter(v=>v.site==='Upsala').map(v=>[v.line,v.row,v.col,v.sonar_m])),CELLS:JSON.stringify(data),SPANISH:JSON.stringify(es)}}).outputFiles[0].text
+const esbuild=(f,es)=>buildSync({entryPoints:['abyss/'+f+'.ts'],bundle:true,write:false,minify:true,define:{GAPS:JSON.stringify(csv('othermodel/geometry').map(v=>[v.sonar,v.gap2,v.gap3])),RUN:JSON.stringify(csv('distance/sequences').filter(v=>v.site==='Upsala').map(v=>[v.line,v.row,v.col,v.sonar_m])),CELLS:JSON.stringify(data),SPANISH:JSON.stringify(es)}}).outputFiles[0].text
 const template=read('abyss/index.html','utf8')
 run('node_modules/.bin/tsc',['--noEmit','--strict','--target','ES2022','--module','ESNext','--moduleResolution','bundler','--skipLibCheck','--ignoreConfig','abyss/main.ts','abyss/film.ts'],{stdio:'inherit'})
 const css=run('node_modules/.bin/tailwindcss',['-i','-','--minify'],{input:'@import "tailwindcss" source(none); @source "./abyss/index.html"; @source "./abyss/main.ts"; @theme {--font-sans:system-ui, sans-serif;--font-serif:Georgia,serif;--font-mono:ui-monospace,monospace;}',encoding:'utf8'})
