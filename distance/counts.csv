@@ -1,0 +1,7 @@
+site,subset,cells,records,deep_records,sonar,balanced,all_deep,model,stress
+Viedma,all,219,4876,983,38,39,25,0,
+Viedma,interior,150,3213,958,37,38,25,0,19
+Viedma,tight,87,2440,828,28,29,16,0,13
+Upsala,all,269,6677,3333,83,83,78,0,
+Upsala,interior,179,4626,2817,63,63,60,0,51
+Upsala,tight,102,3340,2111,40,40,37,0,32

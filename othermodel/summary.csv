@@ -1,0 +1,10 @@
+area,sample,cells,soundings,survey_gt500,iceboost_gt500,farinotti_gt500,iceboost_max_m,farinotti_max_m,median_survey_minus_iceboost_m,median_survey_minus_farinotti_m,hybrid_farinotti_gt500,hybrid_millan_gt500,hybrid_millan_and_survey_gt500
+Viedma,paired,215,4727,38,0,0,405.64,62.86,122.624,300.14,,,
+Viedma,interior,150,3213,37,0,0,405.64,62.86,146.571,355.759,,,
+Viedma,hybrid,214,4690,38,0,0,405.64,62.86,122.971,300.32,0,0,0
+Upsala,paired,260,6589,83,0,0,461.093,234.081,65.425,277.069,,,
+Upsala,interior,179,4626,63,0,0,422.719,230.933,77.288,284.153,,,
+Upsala,hybrid,258,6544,83,0,0,461.093,234.081,66.481,279.558,0,65,12
+Both,paired,475,11316,121,0,0,461.093,234.081,88.216,288.689,,,
+Both,interior,329,7839,100,0,0,422.719,230.933,115.07,317.285,,,
+Both,hybrid,472,11234,121,0,0,461.093,234.081,89.766,289.028,0,65,12

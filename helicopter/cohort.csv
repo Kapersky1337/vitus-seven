@@ -1,0 +1,5 @@
+site,cohort,radar_cells,sonar_cells,radar_bed_residual_m,sonar_bed_residual_m,contrast_m
+Upsala,all,560,269,79.973,-49.353,129.326
+Upsala,restricted,202,102,121.679,-110.548,232.227
+Viedma,all,803,219,168.298,-118.804,287.102
+Viedma,restricted,304,87,159.847,-158.525,318.373

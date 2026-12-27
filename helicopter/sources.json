@@ -1,0 +1,30 @@
+{
+  "latest.csv": {
+    "url": "https://zenodo.org/api/records/24973993/files/01_GPR_measurement_data.csv/content",
+    "sha256": "43b267d5cbd480d0f7981c42b8c4bd7cc71fc1a177066cd567b478a33058e646"
+  },
+  "RGI60-17.00172.tif": {
+    "url": "https://amzn-s3-iceboost.s3.eu-south-1.amazonaws.com/RGI62/rgi17/RGI60-17.00172.tif",
+    "sha256": "e68cdc365b61af87e649e3ef76c451b2cc65201435d2260dbfc0c72a321dc0ee",
+    "id": "RGI60-17.00172",
+    "name": "Upsala + Cono",
+    "method": "ICEBOOST v2.0 model",
+    "production_date": "07-November-2025"
+  },
+  "RGI60-17.00312.tif": {
+    "url": "https://amzn-s3-iceboost.s3.eu-south-1.amazonaws.com/RGI62/rgi17/RGI60-17.00312.tif",
+    "sha256": "7c6c416e46a2b8300d42837f986a9d9a4fdf8a6867e58e6e71e17746e51adc82",
+    "id": "RGI60-17.00312",
+    "name": "Perito Moreno",
+    "method": "ICEBOOST v2.0 model",
+    "production_date": "07-November-2025"
+  },
+  "RGI60-17.05076.tif": {
+    "url": "https://amzn-s3-iceboost.s3.eu-south-1.amazonaws.com/RGI62/rgi17/RGI60-17.05076.tif",
+    "sha256": "d89b54d2b500035f5e779bd9f060ef15896c3a428fe0f0966fed964e226f1a06",
+    "id": "RGI60-17.05076",
+    "name": "Viedma",
+    "method": "ICEBOOST v2.0 model",
+    "production_date": "07-November-2025"
+  }
+}

@@ -1,6 +1,14 @@
-# Seven in the melt
+# Half a kilometre down
 
-**New study** · [The lake below the bed](https://kapersky1337.github.io/vitus-seven/bed.html) · [Methods and limitations](STUDY.md) · [Download the research note](bed-study.pdf)
+**Zeel Patel · 27 December 2026** · [Explore Patagonia](https://kapersky1337.github.io/vitus-seven/deep.html) · [Versión en español](https://kapersky1337.github.io/vitus-seven/profundidad.html) · [Methods, data and credits](atlas/) · [Watch 27 seconds](https://kapersky1337.github.io/vitus-seven/atlas/depth.mp4)
+
+Across two lake sectors in Argentine Patagonia, 11,316 sonar readings fall within 475 matched 100 m squares. Median measured depth reaches 500 m in 121 squares. Depths inferred from two glacier reconstructions reach it in zero. [Follow 978 consecutive readings at Brazo Upsala](https://kapersky1337.github.io/vitus-seven/deep.html#readings) or [check the 475 comparisons](atlas/comparison.csv).
+
+The field teams had already documented this deep water. This comparison tests a particular use of historical ice data. The calculations are reproducible, the geographic sample is limited, and external scientific review is pending. The [atlas](atlas/) explains source attribution and noncommercial share-alike terms.
+
+## Seven in the melt
+
+**Alaska study** · [The lake below the bed](https://kapersky1337.github.io/vitus-seven/bed.html) · [Methods and limitations](STUDY.md) · [Download the research note](bed-study.pdf)
 
 **Zeel Patel · 26 December 2026 · Exploratory satellite measurements**
 

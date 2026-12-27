@@ -1,0 +1,13 @@
+site,group,side_m,phases,cells,min_blocks,max_blocks
+Viedma,sonar,300,9,38,9,11
+Viedma,stress,300,9,19,6,7
+Viedma,sonar,500,25,38,5,7
+Viedma,stress,500,25,19,3,5
+Viedma,sonar,1000,100,38,2,5
+Viedma,stress,1000,100,19,1,4
+Upsala,sonar,300,9,83,20,24
+Upsala,stress,300,9,51,10,14
+Upsala,sonar,500,25,83,11,15
+Upsala,stress,500,25,51,6,8
+Upsala,sonar,1000,100,83,4,9
+Upsala,stress,1000,100,51,3,5

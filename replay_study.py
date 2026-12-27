@@ -23,7 +23,9 @@ def replay(folder):
     for task in ('crossing/compare','crossing/cells','cause/registration','cause/profiles','cause/datum',
                  'cause/counterfactual','cause/omit','triangulate/check','repeat/compare','worldtest/replay','worldtest/compare',
                  'worldtest/sonar/depth','worldtest/sonar/center','viedma/profile','viedma/outline',
-                 'polar/audit','polar/contrast','polar/surface','blind/check'):
+                 'polar/audit','polar/contrast','polar/surface','blind/check',
+                 'othermodel/compare','othermodel/stress','distance/depth500','helicopter/flight',
+                 'helicopter/relief','atlas/prepare'):
         run(task)
     original=table('triangulate/results')
     alt={f"R{v['row']}C{v['col']}":float(v['gap_m']) for v in table('blind/alaska') if int(v['selected'])}
@@ -63,7 +65,26 @@ def replay(folder):
     assert float(table('worldtest/sonar/neighbourhood')[-1]['stress_gap_m'])==305.48
     p=next(v for v in table('polar/contrast') if v['i']=='3303' and v['j']=='3390')
     assert [float(p[k]) for k in ('grid_change_m','change_2022_m','change_2024_m')]==[302.346,21,21.5]
-    print('PASS • Alaska, glacier-edge experiment, optical screen, Argentina and Greenland')
+    comparison=table('atlas/comparison')
+    assert len(comparison)==475 and sum(int(v['n']) for v in comparison)==11316
+    assert all(float(v['far'])<500 and float(v['ice'])<500 for v in comparison)
+    assert sum(float(v['sonar'])>=500 for v in comparison)==121
+    assert sum(float(v['max'])>=500 for v in comparison)==146
+    assert sum(float(v['min'])>=500 for v in comparison)==103
+    track=[v for v in table('distance/sequences') if v['site']=='Upsala']
+    assert [int(v['line']) for v in track]==list(range(7521,8499))
+    assert min(float(v['sonar_m']) for v in track)==501.06
+    cells={(v['row'],v['col']):v for v in comparison if v['site']=='Upsala'}
+    pairs={(v['row'],v['col']) for v in track}
+    assert len(pairs)==27 and pairs<=set(cells)
+    assert max(float(cells[k]['far']) for k in pairs)<210
+    assert max(float(cells[k]['ice']) for k in pairs)<409
+    checks=[v for v in table('othermodel/stress') if v['interior3x3']=='1' and v['both_miss_3']!='']
+    assert len(checks)==324 and sum(int(v['both_miss_3']) for v in checks)==70
+    assert sum(float(v['survey_lower_m'])>500 and max(float(v['iceboost_3_m']),float(v['farinotti_3_m']))+25<500 for v in checks)==57
+    assert abs(float(next(v for v in table('helicopter/contrast') if float(v['water_reference_m'])==250)['span_gap_m'])-791.758)<.002
+    assert len(table('helicopter/flight'))==2717
+    print('PASS • Alaska, global screen, Greenland, two-model sonar comparison and helicopter test')
 
 if __name__=='__main__':
     os.environ['PROJ_NETWORK']='OFF'

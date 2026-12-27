@@ -1,0 +1,1 @@
+export type Cell={site:'Viedma'|'Upsala',row:number,col:number,lat:number,lon:number,n:number,far:number,ice:number,sonar:number,min:number,max:number,stress:number,interior:number,tight:number,east:number,south:number}

@@ -1,0 +1,10 @@
+glacier,subset,source_picks,matched_picks,cells,median_h_gap,median_b_gap,above100,below_neg100,floor_b_3_over100,floor_b_5_over100
+Upsala,all,23489,23489,560,168.66,79.973,252,33,,
+Upsala,core,23489,22710,479,170.149,80.835,223,27,37,
+Upsala,strict,23489,10713,202,207.163,121.679,111,8,15,10
+Perito Moreno,all,60270,60270,1354,70.797,58.949,358,101,,
+Perito Moreno,core,60270,57368,1089,70.12,57.103,283,86,35,
+Perito Moreno,strict,60270,24367,404,75.344,65.901,138,20,18,9
+Viedma,all,32311,32311,803,254.953,168.298,583,4,,
+Viedma,core,32311,30728,639,258.727,170.929,477,3,165,
+Viedma,strict,32311,17263,304,245.231,159.847,217,1,64,33

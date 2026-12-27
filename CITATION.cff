@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "Please cite the analysis and credit Copernicus Sentinel and USGS Landsat data."
-title: "The lake below the bed. Glacier margin comparisons from Alaska, Patagonia and Greenland"
+message: "Please cite this comparison and credit the field, satellite and glacier data providers listed in atlas/README.md."
+title: "Half a kilometre down. Sonar and glacier reconstructions in Patagonia"
 authors:
   - family-names: Patel
     given-names: Zeel
 type: dataset
-date-released: 2026-12-26
+date-released: 2026-12-27
 repository-code: "https://github.com/Kapersky1337/vitus-seven"
-version: 1.1.0
-url: "https://kapersky1337.github.io/vitus-seven/bed.html"
+version: 2.0.0
+url: "https://kapersky1337.github.io/vitus-seven/deep.html"
